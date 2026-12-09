@@ -1,0 +1,197 @@
+{
+ "version": 1,
+ "nombre": "Me gusta derecho de peticion",
+ "creada": "2026-10-28 17:37",
+ "pasos": [
+  {
+   "tipo": "tocar",
+   "x": 0.7065,
+   "y": 0.91497,
+   "horizontal": false,
+   "espera": 2
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.7065,
+   "y": 0.91497,
+   "horizontal": false,
+   "espera": 1.67
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.37316,
+   "y": 0.0698,
+   "horizontal": false,
+   "espera": 3.76,
+   "objetivo": {
+    "id": "action_bar_search_edit_text",
+    "texto": "Search with Meta AI",
+    "descripcion": "Search",
+    "clase": "Button"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.49181,
+   "y": 0.0698,
+   "horizontal": false,
+   "espera": 9.89,
+   "objetivo": {
+    "id": "action_bar_search_edit_text",
+    "texto": "Search with Meta AI",
+    "descripcion": "",
+    "clase": "EditText"
+   }
+  },
+  {
+   "tipo": "texto",
+   "texto": "w",
+   "espera": 2.48
+  },
+  {
+   "tipo": "texto",
+   "texto": "a",
+   "espera": 0.67
+  },
+  {
+   "tipo": "texto",
+   "texto": "l",
+   "espera": 2.3
+  },
+  {
+   "tipo": "texto",
+   "texto": "t",
+   "espera": 0.8
+  },
+  {
+   "tipo": "texto",
+   "texto": "er",
+   "espera": 0.29
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.5596,
+   "y": 0.07995,
+   "horizontal": false,
+   "espera": 8.8,
+   "objetivo": {
+    "id": "action_bar_search_edit_text",
+    "texto": "walter",
+    "descripcion": "",
+    "clase": "EditText"
+   }
+  },
+  {
+   "tipo": "tecla",
+   "tecla": "67",
+   "espera": 3.83
+  },
+  {
+   "tipo": "tecla",
+   "tecla": "67",
+   "espera": 0.97
+  },
+  {
+   "tipo": "tecla",
+   "tecla": "67",
+   "espera": 0.8
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.29972,
+   "y": 0.13579,
+   "horizontal": false,
+   "espera": 6.49,
+   "objetivo": {
+    "id": "row_search_user_username",
+    "texto": "warrieta.gomez",
+    "descripcion": "",
+    "clase": "TextView"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.36186,
+   "y": 0.62056,
+   "horizontal": false,
+   "espera": 12.32,
+   "objetivo": {
+    "id": "profile_tab_icon_view",
+    "texto": "",
+    "descripcion": "Reels",
+    "clase": "ImageView"
+   }
+  },
+  {
+   "tipo": "deslizar",
+   "x1": 0.5,
+   "y1": 0.65,
+   "x2": 0.5,
+   "y2": 0.35,
+   "ms": 250,
+   "horizontal": false,
+   "espera": 5.46
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.07938,
+   "y": 0.81091,
+   "horizontal": false,
+   "espera": 6.35,
+   "objetivo": {
+    "id": "preview_clip_thumbnail",
+    "texto": "",
+    "descripcion": "Reel by warrieta.gomez. View Count 30.5K. Double tap to play or pause.",
+    "clase": "Button"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.92684,
+   "y": 0.38198,
+   "horizontal": false,
+   "espera": 6.34,
+   "objetivo": {
+    "id": "like_button",
+    "texto": "",
+    "descripcion": "Like",
+    "clase": "ViewGroup"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.92119,
+   "y": 0.55711,
+   "horizontal": false,
+   "espera": 7.16,
+   "objetivo": {
+    "id": "",
+    "texto": "",
+    "descripcion": "Repost",
+    "clase": "Button"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.77429,
+   "y": 0.96574,
+   "horizontal": false,
+   "espera": 10.1
+  }
+ ],
+ "final": [
+  "id:action_bar_title",
+  "id:action_bar_username_container",
+  "id:preview_clip_play_count",
+  "id:preview_clip_thumbnail",
+  "id:profile_tab_icon_view",
+  "t:Back",
+  "t:Grid view",
+  "t:Open notification settings",
+  "t:Options",
+  "t:Photos of you",
+  "t:Reels",
+  "t:Reposted",
+  "t:warrieta.gomez"
+ ]
+}

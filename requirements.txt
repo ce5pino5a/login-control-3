@@ -1,0 +1,7 @@
+Pillow>=10
+mcp>=1.2
+av>=12
+anthropic>=2.1
+keyring>=24
+
+uiautomator2>=3.7.1,<4

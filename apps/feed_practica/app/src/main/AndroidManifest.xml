@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feed de Práctica: sin permisos. No usa internet ni lee nada del teléfono.
+     El paquete (co.logincontrol.practica) y las versiones de SDK están en app/build.gradle;
+     compilar_apk.py los pasa a aapt2 cuando se compila sin Gradle. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <application
+        android:label="Feed de Práctica"
+        android:allowBackup="false"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity
+            android:name="co.logincontrol.practica.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

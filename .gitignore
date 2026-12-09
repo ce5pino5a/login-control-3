@@ -1,0 +1,50 @@
+# Login Control 3.0: al repositorio solo van código, pruebas y documentación.
+# Todo lo demás (datos de la granja, capturas, logs, entornos, binarios) queda fuera.
+/*
+
+!/.gitignore
+!/app.py
+!/mcp_server.py
+!/abrir_enlace.py
+!/abrir_perfil_facebook.bat
+!/iniciar.bat
+!/requirements.txt
+!/README.md
+!/informe_trustfarm.md
+!/LogincontRol.jpeg
+!/Logo LogincontRol.jpeg
+
+!/core/
+!/scripts/
+!/tests/
+!/macros/
+!/skills/
+!/docs/
+!/assets/
+!/apps/
+
+!/.claude/
+/.claude/*
+!/.claude/skills/
+
+!/limpiar_metadatos/
+/limpiar_metadatos/*
+!/limpiar_metadatos/limpiar_metadatos.py
+!/limpiar_metadatos/fuente/
+
+!/aprendizaje/
+/aprendizaje/*
+!/aprendizaje/APRENDIZAJE.md
+
+!/.preparacion-pruebas/
+/.preparacion-pruebas/*
+!/.preparacion-pruebas/herramientas/
+
+# Nunca: compilados, claves de firma ni ejecutables
+__pycache__/
+*.pyc
+*.keystore
+*.jks
+*.apk
+*.idsig
+*.exe

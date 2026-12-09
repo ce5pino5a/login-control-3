@@ -1,0 +1,242 @@
+{
+ "version": 1,
+ "nombre": "Macro santiago",
+ "creada": "2026-11-13 15:36",
+ "pasos": [
+  {
+   "tipo": "tocar",
+   "x": 0.88489,
+   "y": 0.89234,
+   "horizontal": false,
+   "espera": 2,
+   "objetivo": {
+    "id": "hotseat_icon",
+    "texto": "Instagram",
+    "descripcion": "Instagram",
+    "clase": "TextView"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.69723,
+   "y": 0.90788,
+   "horizontal": false,
+   "espera": 4.69,
+   "objetivo": {
+    "id": "search_tab",
+    "texto": "",
+    "descripcion": "Search and explore",
+    "clase": "FrameLayout"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.40835,
+   "y": 0.07769,
+   "horizontal": false,
+   "espera": 3.3,
+   "objetivo": {
+    "id": "action_bar_search_edit_text",
+    "texto": "Search with Meta AI",
+    "descripcion": "Search",
+    "clase": "Button"
+   }
+  },
+  {
+   "tipo": "texto",
+   "texto": "sa",
+   "espera": 3.23
+  },
+  {
+   "tipo": "texto",
+   "texto": "n",
+   "espera": 0.2
+  },
+  {
+   "tipo": "texto",
+   "texto": "t",
+   "espera": 0.31
+  },
+  {
+   "tipo": "texto",
+   "texto": "ia",
+   "espera": 0.37
+  },
+  {
+   "tipo": "texto",
+   "texto": "go",
+   "espera": 0.33
+  },
+  {
+   "tipo": "texto",
+   "texto": "e",
+   "espera": 3.78
+  },
+  {
+   "tipo": "texto",
+   "texto": "a",
+   "espera": 0.34
+  },
+  {
+   "tipo": "texto",
+   "texto": "l",
+   "espera": 0.61
+  },
+  {
+   "tipo": "texto",
+   "texto": "c",
+   "espera": 0.24
+  },
+  {
+   "tipo": "texto",
+   "texto": "a",
+   "espera": 0.27
+  },
+  {
+   "tipo": "texto",
+   "texto": "la",
+   "espera": 1.01
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.33921,
+   "y": 0.2364,
+   "horizontal": false,
+   "espera": 9.36,
+   "objetivo": {
+    "id": "row_search_user_fullname",
+    "texto": "Santiago Alcala",
+    "descripcion": "",
+    "clase": "TextView"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.39106,
+   "y": 0.67259,
+   "horizontal": false,
+   "espera": 3.53,
+   "objetivo": {
+    "id": "profile_tab_icon_view",
+    "texto": "",
+    "descripcion": "Reels",
+    "clase": "ImageView"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.11946,
+   "y": 0.78912,
+   "horizontal": false,
+   "espera": 3.02,
+   "objetivo": {
+    "id": "preview_clip_thumbnail",
+    "texto": "",
+    "descripcion": "Reel by santiagoealcala. View Count 2,077. Double tap to play or pause.",
+    "clase": "Button"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.91452,
+   "y": 0.37847,
+   "horizontal": false,
+   "espera": 3.48,
+   "objetivo": {
+    "id": "like_button",
+    "texto": "",
+    "descripcion": "Like",
+    "clase": "ImageView"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.91452,
+   "y": 0.37847,
+   "horizontal": false,
+   "espera": 1.85,
+   "objetivo": {
+    "id": "like_button",
+    "texto": "",
+    "descripcion": "Like",
+    "clase": "ImageView"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.91452,
+   "y": 0.55605,
+   "horizontal": false,
+   "espera": 4.5,
+   "objetivo": {
+    "id": "",
+    "texto": "",
+    "descripcion": "Repost",
+    "clase": "Button"
+   }
+  },
+  {
+   "tipo": "tocar",
+   "x": 0.91452,
+   "y": 0.55605,
+   "horizontal": false,
+   "espera": 1.38,
+   "objetivo": {
+    "id": "",
+    "texto": "",
+    "descripcion": "Repost",
+    "clase": "Button"
+   }
+  }
+ ],
+ "final": [
+  "id:back",
+  "id:battery",
+  "id:battery_percentage_view",
+  "id:clips_author_info_component",
+  "id:clips_author_profile_pic",
+  "id:clips_author_username",
+  "id:clips_media_component",
+  "id:clips_ufi_more_button_component",
+  "id:clips_video_container",
+  "id:clips_viewer_action_bar_title",
+  "id:clock",
+  "id:comment_button",
+  "id:comment_composer_text_view",
+  "id:comment_count",
+  "id:direct_share_button",
+  "id:home",
+  "id:like_button",
+  "id:like_count",
+  "id:mobile_signal",
+  "id:recent_apps",
+  "id:repost_count",
+  "id:save_button",
+  "id:save_count",
+  "id:scrubber",
+  "id:trigger_layout",
+  "id:trigger_layout_container",
+  "id:ufi_text_component",
+  "id:wifi_combo",
+  "t:Add a thought…",
+  "t:Add comment…",
+  "t:Back",
+  "t:Comment",
+  "t:Create a reel",
+  "t:Edge panels",
+  "t:Home",
+  "t:Like",
+  "t:More",
+  "t:Phone three bars.",
+  "t:Profile picture of santiagoealcala",
+  "t:Recents",
+  "t:Reels",
+  "t:Repost",
+  "t:Ringer vibrate.",
+  "t:Save",
+  "t:Share",
+  "t:VPN on.",
+  "t:Wifi two bars.",
+  "t:santiagoealcala"
+ ]
+}
